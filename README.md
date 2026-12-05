@@ -10,6 +10,8 @@
 - **B2B lead generation for the Saudi market**: a 5-stage n8n system. It searches Apollo across 3 tiers, skips leads already in the CRM, reveals phones through a webhook until it finds a Gulf mobile, and sends daily and weekly reports.
 - **Social media content engine**: briefs become platform-specific captions and AI visuals, pass email approval, then publish on schedule.
 
+See how these automation systems fit together in my **[automation case studies](https://claude.ai/artifact/QvhePcyFed9w9Ch9yYGmcu)**.
+
 ## Stack
 
 `Claude API` `OpenAI API` `LangChain` `RAG` `n8n` `Make` `Botpress` `Python` `TypeScript` `Dart` `Flutter` `Supabase` `Cloudflare Workers` `FastAPI`
