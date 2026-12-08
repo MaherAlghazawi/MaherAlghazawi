@@ -12,7 +12,7 @@
 | B2B lead generation | Apollo and CRM integration for discovering contacts, preventing duplicates, enriching phone records and reporting. The in-house CRM reached **7,700+ leads**. | [Case study and workflows](https://maheralghazawi.github.io/#leads) |
 | Mualimi | An AI tutor for Syrian students, built with Flutter, Supabase Edge Functions and the Claude API. It supports tutoring, question generation and grading. | [Case study](https://maheralghazawi.github.io/#mualimi) · [Live app](https://mualimi-e5i.pages.dev/) |
 | Smart Transport Assistant | An Arabic WhatsApp assistant for registering drivers and managing approvals, trips and bookings. My work included the Make integration for driver onboarding and approval. | [Case study and Botpress screenshots](https://maheralghazawi.github.io/#whatsapp) |
-| Teacher study platform | A Telegram learning platform and companion app with subscriptions, quizzes and a versioned REST API, built with TypeScript and Cloudflare. | [Case study](https://maheralghazawi.github.io/#telegram) |
+| Teacher study platform | A Telegram learning platform and companion app with subscriptions, quizzes and a versioned REST API, built with TypeScript and Cloudflare. | [Case study](https://maheralghazawi.github.io/#telegram) · [Code and documentation](https://github.com/MaherAlghazawi/teacher-study-platform) |
 
 ## Technologies
 
