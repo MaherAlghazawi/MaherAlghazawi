@@ -2,7 +2,7 @@
 
 **AI & Automation Engineer** based in Damascus, Syria. I build AI agents, LLM applications and workflow automations that connect to the tools teams already use. Open to remote roles and automation projects.
 
-[Portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال](https://maheralghazawi.github.io/ar/) · [Résumé (English PDF)](https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view) · [LinkedIn](https://linkedin.com/in/maher-alghazawi)
+[Portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال](https://maheralghazawi.github.io/ar/) · [Résumé (English PDF)](https://maheralghazawi.github.io/maher-alghazawi-cv.pdf) · [LinkedIn](https://linkedin.com/in/maher-alghazawi)
 
 ## Selected work
 
