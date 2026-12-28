@@ -1,43 +1,57 @@
 # Maher Alghazawi · ماهر الغزاوي
 
-**AI & Automation Engineer** based in Damascus, Syria. I build Python integrations and n8n workflows for recruiting, sales and customer support. My recruiting system has processed **2,000+ CVs since February 2026**. I also created [Mualimi](https://maheralghazawi.com/projects/mualimi/), an AI tutor for the Syrian curriculum. I’m open to remote roles and freelance work.
+**AI & Automation Engineer** · Damascus, Syria
 
-[Portfolio](https://maheralghazawi.com/) · [معرض الأعمال](https://maheralghazawi.com/ar/) · [Résumé (English PDF)](https://maheralghazawi.com/maher-alghazawi-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/maher-alghazawi/) · [Email](mailto:maher.alghazawi.ai@gmail.com)
+I build systems for recruiting, sales and customer support with Python, n8n and REST APIs. My recruiting pipeline has processed **2,000+ CVs since February 2026**. I also built Mualimi, an AI tutor for students following the Syrian curriculum.
 
-[About me](https://maheralghazawi.com/about/) · [Technical blog](https://maheralghazawi.com/blog/) · [Awards](https://maheralghazawi.com/awards/) · [Certificates](https://maheralghazawi.com/certificates/) · [Krown](https://www.krown.me/maher-alghazawi)
+[Portfolio](https://maheralghazawi.com/) · [Résumé (PDF)](https://maheralghazawi.com/maher-alghazawi-cv.pdf) · [About me](https://maheralghazawi.com/about/) · [Technical blog](https://maheralghazawi.com/blog/)
 
-## Try an automation
+<div dir="rtl" lang="ar">
 
-[Check four synthetic CRM records](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo). Run the same batch twice to see how a duplicate check prevents repeated inserts. [Download the n8n workflow or run the Node.js example](https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup).
+**مهندس ذكاء اصطناعي وأتمتة** · دمشق، سوريا
+
+أطوّر أنظمة للتوظيف والمبيعات وخدمة العملاء باستخدام Python وn8n وواجهات REST. عالج نظام التوظيف الذي بنيته **أكثر من 2,000 سيرة ذاتية منذ فبراير 2026**. وطوّرتُ «مُعلّمي»، وهو تطبيق يساعد طلاب المنهاج السوري على فهم المسائل خطوة بخطوة.
+
+[معرض الأعمال](https://maheralghazawi.com/ar/) · [السيرة الذاتية بالعربية (PDF)](https://maheralghazawi.com/maher-alghazawi-cv-ar.pdf) · [من أنا](https://maheralghazawi.com/ar/about/) · [المدوّنة التقنية](https://maheralghazawi.com/ar/blog/)
+
+</div>
+
+**Open to remote roles and freelance projects** · متاح للعمل عن بُعد والمشاريع المستقلة
+
+[LinkedIn](https://www.linkedin.com/in/maher-alghazawi/) · [Krown](https://www.krown.me/maher-alghazawi) · [Email / البريد الإلكتروني](mailto:maher.alghazawi.ai@gmail.com) · [Book a call / احجز مكالمة](https://cal.com/maher-alghazawi/intro)
 
 ## Selected work
 
-| Project | What I built | Explore |
-| --- | --- | --- |
-| GCC B2B lead generation | I built the REST integration connecting Apollo to the internal CRM for lead discovery across six Gulf countries. The integration checks for duplicates before using credits. The CRM held **8,000+ records in total** at the latest count. | [Six core workflows and one import](https://maheralghazawi.com/projects/gcc-lead-generation/) · [Run the CRM example](https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup) |
-| AI recruiting pipeline | Eight n8n workflows for CV intake, OCR, deduplication, job matching and interview coordination. The system processed **2,000+ CVs** since February 2026. | [Case study and eight workflows](https://maheralghazawi.com/projects/ai-recruiting/) |
-| Teacher study platform | I built the Telegram bot, versioned REST API, and teacher dashboard. The repository includes a runnable TypeScript sample for study streaks and quiz scores. | [Code and quick start](https://github.com/MaherAlghazawi/teacher-study-platform#try-the-public-typescript-sample) · [Case study](https://maheralghazawi.com/projects/telegram-study-platform/) |
-| Mualimi | An AI tutor for Syrian students, built with Flutter and Supabase Edge Functions. It supports tutoring, question generation and grading. | [Case study](https://maheralghazawi.com/projects/mualimi/) · [Live app](https://mualimi-e5i.pages.dev/) |
-| Arabic subtitle generator | An open-source Python tool that turns English speech into timed Arabic subtitles with Whisper and Claude, checks every line against subtitle display rules and lists the riskiest lines for a translator to review. **78.3%** of subtitles met every rule on a measured test clip, at about 3 US cents per video minute. | [Code and quick start](https://github.com/MaherAlghazawi/arabic-subtitle-pipeline#try-it) · [Case study](https://maheralghazawi.com/projects/arabic-subtitles/) |
-| Smart Transport Assistant | An Arabic WhatsApp assistant for registering drivers and managing approvals, trips and bookings. My work included the Make integration for driver onboarding and approval. | [Case study and Botpress screenshots](https://maheralghazawi.com/projects/smart-transport/) |
+- **[Recruiting automation](https://maheralghazawi.com/projects/ai-recruiting/)** — Eight n8n workflows turn applications and scanned CVs into candidate profiles, merge duplicates, match applicants to job requirements and coordinate interviews.
+- **[B2B sales across six Gulf countries](https://maheralghazawi.com/projects/gcc-lead-generation/)** — I connected Apollo to an internal CRM with 8,000+ records in total. The integration checks for existing contacts before spending credits. [Try the duplicate check](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo) with four synthetic records or [run the example locally](https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup).
+- **[WhatsApp and Odoo](https://maheralghazawi.com/projects/odoo-automation/)** — The assistant checks stock, opens repair requests and creates a sales order only after the customer confirms.
+- **[Telegram study platform](https://maheralghazawi.com/projects/telegram-study-platform/)** — I built the bot, the REST API for the Android app and the teacher dashboard. [Run the TypeScript sample](https://github.com/MaherAlghazawi/teacher-study-platform#try-the-public-typescript-sample).
+- **[Mualimi](https://maheralghazawi.com/projects/mualimi/)** — A Flutter app with Supabase Edge Functions that explains problems, generates practice questions and grades answers. [Open the app](https://mualimi-e5i.pages.dev/).
+- **[Arabic subtitle generator](https://maheralghazawi.com/projects/arabic-subtitles/)** — This open-source Python tool uses Whisper and Claude to draft timed Arabic subtitles from English speech. It flags lines that are too long to read in the available time. On a three-minute test clip, 78.3% of subtitles passed every display rule in version 0.7. [Try the pipeline](https://github.com/MaherAlghazawi/arabic-subtitle-pipeline#try-it).
+- **[WhatsApp transport assistant](https://maheralghazawi.com/projects/smart-transport/)** — I built the Make integration for driver registration and approval in an Arabic Botpress assistant.
 
-## Technologies
+**Tools I use** · Python, TypeScript, n8n, REST APIs, webhooks, OCR, OpenAI and Claude APIs, RAG, Flutter, Supabase and Cloudflare Workers.
 
-**Workflow automation** · n8n, Make, Botpress, REST APIs and webhooks ([GCC CRM integration](https://maheralghazawi.com/projects/gcc-lead-generation/))
+I co-built a [warehouse robot](https://maheralghazawi.com/projects/robotics/#arc9) that earned our team bronze at ARC9 Syria in 2024. I also coached a Codeavour 5.0 team that placed third nationally in Syria.
 
-**Applied AI** · OCR, model-assisted matching, OpenAI and Claude APIs, RAG ([recruiting workflows](https://maheralghazawi.com/projects/ai-recruiting/))
+[All projects](https://maheralghazawi.com/projects/) · [Teaching](https://maheralghazawi.com/#teaching) · [Awards](https://maheralghazawi.com/awards/) · [Certificates](https://maheralghazawi.com/certificates/)
 
-**Product and backend** · Python, TypeScript, Flutter, Supabase and Cloudflare Workers ([Mualimi](https://maheralghazawi.com/projects/mualimi/) · [TypeScript sample](https://github.com/MaherAlghazawi/teacher-study-platform))
+<div dir="rtl" lang="ar">
 
-## Recognition
+## مشاريع مختارة
 
-- Co-built a [warehouse management robot](https://maheralghazawi.com/projects/robotics/#arc9) that earned our team bronze at ARC9 Syria Robotics in 2024.
-- Coached a Codeavour 5.0 team that placed third nationally in Syria. [Training and mentorship](https://maheralghazawi.com/#teaching)
+- **[أتمتة التوظيف](https://maheralghazawi.com/ar/projects/ai-recruiting/)** — ثمانية مسارات في n8n تستخرج بيانات المتقدمين حتى من السير الممسوحة ضوئيًا، وتدمج السجلات المكرّرة، وتطابق المهارات مع متطلبات الوظيفة وتنسّق المقابلات.
+- **[المبيعات في ست دول خليجية](https://maheralghazawi.com/ar/projects/gcc-lead-generation/)** — ربطتُ Apollo بنظام لإدارة العملاء يضمّ أكثر من 8,000 سجل إجمالًا. يتحقّق النظام من وجود العميل قبل استهلاك الرصيد. [جرّب منع التكرار](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo) بأربعة سجلات تجريبية.
+- **[خدمة العملاء عبر واتساب وOdoo](https://maheralghazawi.com/ar/projects/odoo-automation/)** — يتحقّق المساعد من المخزون ويفتح طلبات الصيانة وينتظر موافقة العميل قبل إنشاء أمر البيع.
+- **[منصة الدراسة عبر تيليغرام](https://maheralghazawi.com/ar/projects/telegram-study-platform/)** — طوّرتُ البوت وواجهة البرمجة لتطبيق أندرويد ولوحة المعلّم. [دليل تشغيل المثال بالعربية](https://github.com/MaherAlghazawi/teacher-study-platform/blob/main/README.ar.md).
+- **[تطبيق مُعلّمي](https://maheralghazawi.com/ar/projects/mualimi/)** — يشرح المسائل ويولّد أسئلة للتدرّب ويصحّح الإجابات. طوّرته باستخدام Flutter وSupabase. [افتح التطبيق](https://mualimi-e5i.pages.dev/).
+- **[الترجمة العربية للفيديو](https://maheralghazawi.com/ar/projects/arabic-subtitles/)** — أداة مفتوحة المصدر تستخدم Whisper وClaude لإعداد ترجمة عربية موقّتة للكلام الإنجليزي، وتحدّد الأسطر التي تحتاج إلى المراجعة أولًا. في اختبار على مقطع مدته ثلاث دقائق، استوفت 78.3% من الترجمات جميع قواعد العرض في الإصدار 0.7. [الكود وطريقة التشغيل](https://github.com/MaherAlghazawi/arabic-subtitle-pipeline#try-it).
+- **[مساعد النقل عبر واتساب](https://maheralghazawi.com/ar/projects/smart-transport/)** — طوّرتُ آلية تسجيل السائقين والموافقة على طلباتهم باستخدام Make ضمن مساعد عربي مبني على Botpress.
 
-## ماهر الغزاوي بالعربية
+**الأدوات التي أستخدمها** تشمل Python وTypeScript وn8n وواجهات REST وOpenAI وClaude وFlutter وSupabase وCloudflare Workers. أستخدم أيضًا التعرّف الضوئي على النصوص (OCR) والتوليد المعزّز بالاسترجاع (RAG).
 
-أنا ماهر الغزاوي (Maher Alghazawi)، مهندس ذكاء اصطناعي وأتمتة مقيم في دمشق. بنيتُ باستخدام n8n نظامًا عالج أكثر من 2,000 سيرة ذاتية منذ فبراير 2026. وطوّرتُ تطبيق «مُعلّمي» لمساعدة طلاب المنهاج السوري على فهم المسائل خطوة بخطوة.
+شاركت في بناء [روبوت لإدارة المستودعات](https://maheralghazawi.com/ar/projects/robotics/#arc9) أحرز فريقنا به البرونزية في مسابقة ARC9 سوريا عام 2024. ودرّبتُ فريقًا حقق المركز الثالث على مستوى سوريا في مسابقة Codeavour 5.0.
 
-[أتمتة التوظيف](https://maheralghazawi.com/ar/projects/ai-recruiting/) · [توليد العملاء لسوق الخليج](https://maheralghazawi.com/ar/projects/gcc-lead-generation/) · [الترجمة العربية للفيديو](https://maheralghazawi.com/ar/projects/arabic-subtitles/) · [جرّب منع التكرار](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo) · [معرض الأعمال](https://maheralghazawi.com/ar/)
+[جميع المشاريع](https://maheralghazawi.com/ar/projects/) · [التدريب](https://maheralghazawi.com/ar/#teaching) · [الجوائز](https://maheralghazawi.com/ar/awards/) · [الشهادات](https://maheralghazawi.com/ar/certificates/)
 
-[من أنا](https://maheralghazawi.com/ar/about/) · [مدوّنتي التقنية](https://maheralghazawi.com/ar/blog/) · [الجوائز](https://maheralghazawi.com/ar/awards/) · [الشهادات](https://maheralghazawi.com/ar/certificates/) · [تطبيق مُعلّمي](https://maheralghazawi.com/ar/projects/mualimi/)
+</div>
