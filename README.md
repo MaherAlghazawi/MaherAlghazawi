@@ -4,7 +4,7 @@
 
 I build systems for recruiting, sales and customer support with Python, n8n and REST APIs. My recruiting pipeline has processed **2,000+ CVs since February 2026**. I also built Mualimi, an AI tutor for students following the Syrian curriculum.
 
-[Portfolio](https://maheralghazawi.com/) · [Try Mualimi](https://mualimi-e5i.pages.dev/) · [Run the CRM demo](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo) · [Import into n8n](https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup)
+[Portfolio](https://maheralghazawi.com/) · [Try Mualimi](https://mualimi-e5i.pages.dev/) · [Run the CRM demo](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo) · [n8n workflow & tests](https://github.com/MaherAlghazawi/n8n-crm-deduplication)
 
 [Résumé (PDF)](https://maheralghazawi.com/maher-alghazawi-cv.pdf) · [About me](https://maheralghazawi.com/about/) · [Technical blog](https://maheralghazawi.com/blog/)
 
@@ -14,7 +14,7 @@ I build systems for recruiting, sales and customer support with Python, n8n and 
 
 أطوّر أنظمة للتوظيف والمبيعات وخدمة العملاء باستخدام Python وn8n وواجهات REST. عالج نظام التوظيف الذي بنيته **أكثر من 2,000 سيرة ذاتية منذ فبراير 2026**. وطوّرتُ «مُعلّمي»، وهو تطبيق يساعد طلاب المنهاج السوري على فهم المسائل خطوة بخطوة.
 
-[معرض الأعمال](https://maheralghazawi.com/ar/) · [جرّب مُعلّمي](https://mualimi-e5i.pages.dev/) · [جرّب منع التكرار في CRM](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo) · [استيراد المسار في n8n](https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup)
+[معرض الأعمال](https://maheralghazawi.com/ar/) · [جرّب مُعلّمي](https://mualimi-e5i.pages.dev/) · [جرّب منع التكرار في CRM](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo) · [مسار n8n والاختبارات](https://github.com/MaherAlghazawi/n8n-crm-deduplication)
 
 [السيرة الذاتية بالعربية (PDF)](https://maheralghazawi.com/maher-alghazawi-cv-ar.pdf) · [من أنا](https://maheralghazawi.com/ar/about/) · [المدوّنة التقنية](https://maheralghazawi.com/ar/blog/)
 
